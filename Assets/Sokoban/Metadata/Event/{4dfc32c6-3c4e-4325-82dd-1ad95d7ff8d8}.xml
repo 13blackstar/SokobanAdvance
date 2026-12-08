@@ -5,7 +5,7 @@
 			<value>Push</value>
 		</property>
 		<property name="outputFormat">
-			<value>2</value>
+			<value>0</value>
 		</property>
 		<relationship name="folder">
 			<destination>{50923b14-ab72-4de9-9909-87306c780abd}</destination>
@@ -100,7 +100,6 @@
 	<object class="MixerBusEffectChain" id="{33d4d133-01c5-4453-92b3-b928956f2f29}">
 		<relationship name="effects">
 			<destination>{41bc42fd-d743-46ec-9789-2ab10042cd32}</destination>
-			<destination>{a7d0cb2d-6941-403b-8bb3-c70efe131647}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{02a912f1-f49c-4aa5-8915-916f9db15ed6}" />
@@ -114,5 +113,4 @@
 	</object>
 	<object class="MixerBusFader" id="{9b90c958-ecd5-40a5-8e0f-2c0156773152}" />
 	<object class="MixerBusFader" id="{41bc42fd-d743-46ec-9789-2ab10042cd32}" />
-	<object class="SpatialiserEffect" id="{a7d0cb2d-6941-403b-8bb3-c70efe131647}" />
 </objects>

@@ -5,7 +5,7 @@
 			<value>BoxTarget</value>
 		</property>
 		<property name="outputFormat">
-			<value>2</value>
+			<value>1</value>
 		</property>
 		<relationship name="folder">
 			<destination>{50923b14-ab72-4de9-9909-87306c780abd}</destination>
@@ -97,7 +97,6 @@
 	<object class="MixerBusEffectChain" id="{35471d67-ee35-4077-9dd5-c8024bf9ac11}">
 		<relationship name="effects">
 			<destination>{d170fe24-9f10-4665-bae6-e5b1384b6f13}</destination>
-			<destination>{6dfd9427-7845-4925-a777-72d09e14cdfe}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{6e832c82-447b-4a08-844e-ba5a424e2b0a}" />
@@ -111,5 +110,4 @@
 	</object>
 	<object class="MixerBusFader" id="{a1f97c25-1f64-480f-9a4a-53ec97251713}" />
 	<object class="MixerBusFader" id="{d170fe24-9f10-4665-bae6-e5b1384b6f13}" />
-	<object class="SpatialiserEffect" id="{6dfd9427-7845-4925-a777-72d09e14cdfe}" />
 </objects>

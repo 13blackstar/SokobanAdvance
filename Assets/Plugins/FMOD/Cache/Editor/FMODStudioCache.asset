@@ -21,7 +21,7 @@ MonoBehaviour:
   Banks:
   - {fileID: -7358698982990328761}
   IsStream: 0
-  Is3D: 1
+  Is3D: 0
   IsOneShot: 1
   Parameters: []
   MinDistance: 1
@@ -42,10 +42,10 @@ MonoBehaviour:
   Path: Assets/Sokoban/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639272134961007482
+  lastModified: 639323685951924647
   FileSizes:
   - Name: Desktop
-    Value: 1216
+    Value: 1388
   Exists: 1
 --- !u!114 &-8216752548821573874
 MonoBehaviour:
@@ -74,6 +74,60 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 30
+--- !u!114 &-7543627592280381084
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/BGM_Winter
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/BGM_Winter
+  Guid:
+    Data1: -1146806204
+    Data2: 1199243388
+    Data3: -1219578188
+    Data4: 1797979290
+  Banks:
+  - {fileID: -7358698982990328761}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 140773
+--- !u!114 &-7464318460901800249
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/BGM_Meadow
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/BGM_Meadow
+  Guid:
+    Data1: -443050731
+    Data2: 1265983568
+    Data3: 1054671759
+    Data4: -1506844968
+  Banks:
+  - {fileID: -7358698982990328761}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 131239
 --- !u!114 &-7358698982990328761
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -89,10 +143,10 @@ MonoBehaviour:
   Path: Assets/Sokoban/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639272134960995914
+  lastModified: 639323685951909618
   FileSizes:
   - Name: Desktop
-    Value: 4090688
+    Value: 7403168
   Exists: 1
 --- !u!114 &-5808389405385296898
 MonoBehaviour:
@@ -202,6 +256,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &-2459470522975037137
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Move
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Move
+  Guid:
+    Data1: -492470855
+    Data2: 1297214382
+    Data3: 1669656246
+    Data4: -1173763667
+  Banks:
+  - {fileID: -7358698982990328761}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 200
 --- !u!114 &-752916172097218830
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -223,7 +304,7 @@ MonoBehaviour:
   Banks:
   - {fileID: -7358698982990328761}
   IsStream: 0
-  Is3D: 1
+  Is3D: 0
   IsOneShot: 1
   Parameters: []
   MinDistance: 1
@@ -252,13 +333,17 @@ MonoBehaviour:
   - {fileID: -8863549775228419928}
   - {fileID: 8077370924685186213}
   - {fileID: -8216752548821573874}
+  - {fileID: -7464318460901800249}
+  - {fileID: -7543627592280381084}
+  - {fileID: -2459470522975037137}
+  - {fileID: 3387091000670088486}
   EditorParameters: []
   MasterBanks:
   - {fileID: -7358698982990328761}
   StringsBanks:
   - {fileID: -8256372900419067497}
   cacheVersion: 131861
-  cacheTime: 639272134961007482
+  cacheTime: 639323685951924647
   SerializableEventsDict:
   - key: event:/BGM_Main
     index: 0
@@ -274,6 +359,14 @@ MonoBehaviour:
     index: 5
   - key: event:/Click
     index: 6
+  - key: event:/BGM_Meadow
+    index: 7
+  - key: event:/BGM_Winter
+    index: 8
+  - key: event:/Move
+    index: 9
+  - key: event:/TextBlip
+    index: 10
 --- !u!114 &22217428472155451
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -402,6 +495,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &3387091000670088486
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/TextBlip
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/TextBlip
+  Guid:
+    Data1: -763671365
+    Data2: 1149325425
+    Data3: -1306290555
+    Data4: 301681838
+  Banks:
+  - {fileID: -7358698982990328761}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 100
 --- !u!114 &3405194254012683891
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -423,7 +543,7 @@ MonoBehaviour:
   Banks:
   - {fileID: -7358698982990328761}
   IsStream: 0
-  Is3D: 1
+  Is3D: 0
   IsOneShot: 1
   Parameters: []
   MinDistance: 1

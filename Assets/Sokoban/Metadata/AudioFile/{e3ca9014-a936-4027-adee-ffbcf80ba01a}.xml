@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{e3ca9014-a936-4027-adee-ffbcf80ba01a}">
+		<property name="assetPath">
+			<value>YTSave.to_YouTube_Media_j0lhxnFX7uo_ブルーアーカイブ-Blue-Archive-OST-140-Defective-Pixel_009_vbr.mp3</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>140.77387755102041</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{dc73ae87-19ed-4738-a39d-6724aba06337}</destination>
+		</relationship>
+	</object>
+</objects>

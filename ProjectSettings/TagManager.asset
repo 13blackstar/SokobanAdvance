@@ -12,6 +12,9 @@ TagManager:
   - Wall
   - Box
   - Target
+  - Slope
+  - Floor
+  - Ice
   layers:
   - Default
   - TransparentFX

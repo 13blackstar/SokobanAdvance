@@ -5,7 +5,7 @@
 			<value>JumpPad</value>
 		</property>
 		<property name="outputFormat">
-			<value>2</value>
+			<value>0</value>
 		</property>
 		<relationship name="folder">
 			<destination>{50923b14-ab72-4de9-9909-87306c780abd}</destination>
@@ -97,7 +97,6 @@
 	<object class="MixerBusEffectChain" id="{6ff63ba6-a616-49e4-894b-6abb0b502047}">
 		<relationship name="effects">
 			<destination>{2c9cf1e9-e29a-43e5-96ef-831271e8170d}</destination>
-			<destination>{f2cc8821-d701-447a-8fa8-bd9dcaf8d39d}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{046c7639-5c3b-4633-a2ba-3b066499ccef}" />
@@ -111,5 +110,4 @@
 	</object>
 	<object class="MixerBusFader" id="{b6bfdf50-20f8-4229-a7ac-d5285f54eec5}" />
 	<object class="MixerBusFader" id="{2c9cf1e9-e29a-43e5-96ef-831271e8170d}" />
-	<object class="SpatialiserEffect" id="{f2cc8821-d701-447a-8fa8-bd9dcaf8d39d}" />
 </objects>
